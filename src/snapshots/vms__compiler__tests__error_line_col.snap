@@ -1,0 +1,5 @@
+---
+source: src/compiler.rs
+expression: err.to_string()
+---
+3:5: undefined variable `z`

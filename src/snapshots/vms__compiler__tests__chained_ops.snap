@@ -1,0 +1,10 @@
+---
+source: src/compiler.rs
+expression: "compile_and_disasm(\"a = 1\\nb = 2\\nc = 3\\na + b + c\")"
+---
+0  load_int r1, 1
+1  load_int r2, 2
+2  load_int r3, 3
+3  add      r4, r1, r2
+4  add      r0, r4, r3
+5  stop

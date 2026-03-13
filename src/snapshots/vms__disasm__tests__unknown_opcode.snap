@@ -1,0 +1,5 @@
+---
+source: src/disasm.rs
+expression: "disassemble(&[0xFF])"
+---
+0  <unknown opcode 0xff>

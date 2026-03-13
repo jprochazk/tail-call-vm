@@ -1,0 +1,5 @@
+---
+source: src/compiler.rs
+expression: err.to_string()
+---
+1:7: invalid token `@`

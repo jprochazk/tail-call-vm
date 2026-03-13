@@ -1,0 +1,6 @@
+---
+source: src/compiler.rs
+expression: "compile_and_disasm(\"42\")"
+---
+0  load_int r0, 42
+1  stop

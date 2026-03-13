@@ -1,0 +1,7 @@
+---
+source: src/compiler.rs
+expression: "compile_and_disasm(\"x = 7\\nx\")"
+---
+0  load_int r1, 7
+1  mov      r0, r1
+2  stop
